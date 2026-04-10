@@ -1,0 +1,26 @@
+{
+  "overview": "A highly modern, professional IT infrastructure and services company website with animated sections, service cards, case studies, testimonials, and a contact form — built for B2B credibility and engagement.",
+  "features": [
+    "Hero section with animated background and CTA",
+    "Interactive service cards (Networking, Cloud, Cybersecurity, Server Management, Data Center)",
+    "Animated stats counters in Why Choose Us section",
+    "About company section with professional overview",
+    "Case studies grid with hover effects",
+    "Client/Partner logos section",
+    "Testimonials cards",
+    "Contact form with success feedback",
+    "Scroll-based fade-in and slide-up animations",
+    "Fully responsive mobile-first design"
+  ],
+  "category": "business",
+  "tags": [
+    "it",
+    "corporate",
+    "services",
+    "b2b",
+    "infrastructure",
+    "responsive",
+    "animated"
+  ],
+  "last_updated": "2026-04-09T18:00:14.728Z"
+}
